@@ -11,7 +11,7 @@ export default function Home() {
     <>
       {/* Home hanya berisi susunan komponen untuk halaman depan */}
       <Hero />
-      <div data-aos="fade-up" data-aos-duration="600">
+      <div data-aos="fade-up" data-aos-duration="1200">
         <Features />
       </div>
       <div data-aos="fade-up" data-aos-delay="200">

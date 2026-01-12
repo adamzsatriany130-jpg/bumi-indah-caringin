@@ -43,7 +43,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <HiOutlinePhone className="text-amber-500 text-xl flex-shrink-0" />
-                <span>(0266) 1234 567</span>
+                <span>+62 895-3650-64682</span>
               </li>
               <li className="flex items-center gap-3">
                 <HiOutlineMail className="text-amber-500 text-xl flex-shrink-0" />
@@ -56,19 +56,19 @@ export default function Footer() {
           <div>
             <h4 className="text-amber-500 text-xs font-bold tracking-[0.2em] uppercase mb-8">Ikuti Kami</h4>
             <div className="flex gap-4 mb-8">
-              <a href="#" aria-label="Instagram" className="bg-white/5 p-3 rounded-full hover:bg-amber-600 transition group">
+              <a href="https://www.instagram.com/bumi_indah.caringin/" aria-label="Instagram" className="bg-white/5 p-3 rounded-full hover:bg-amber-600 transition group">
                 <FaInstagram className="group-hover:text-white" />
               </a>
-              <a href="#" aria-label="Facebook" className="bg-white/5 p-3 rounded-full hover:bg-amber-600 transition group">
+              <a href="https://www.facebook.com/profile.php?id=61579086902623" aria-label="Facebook" className="bg-white/5 p-3 rounded-full hover:bg-amber-600 transition group">
                 <FaFacebookF className="group-hover:text-white" />
               </a>
-              <a href="#" aria-label="WhatsApp" className="bg-white/5 p-3 rounded-full hover:bg-green-600 transition group">
+              <a href="https://wa.me/62895365064682?text=Halo%20Bumi%20Indah%20Caringin,%20saya%20tertarik%20dengan%20unitnya" aria-label="WhatsApp" className="bg-white/5 p-3 rounded-full hover:bg-green-600 transition group">
                 <FaWhatsapp className="group-hover:text-white" />
               </a>
             </div>
             <p className="text-[10px] text-white/40 leading-relaxed uppercase tracking-widest">
               Jam Operasional: <br />
-              Senin - Minggu (08.00 - 17.00)
+              Senin - Jumat (09.00 - 16.00)
             </p>
           </div>
 

@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 // 1. Import file logo kamu
-import logoBrand from '../assets/logo.png'; 
+import logoBrand from '../assets/logo-bic.png'; 
 
 export default function Navbar() {
   const location = useLocation();
@@ -30,10 +30,10 @@ export default function Navbar() {
 
         {/* MENU NAVIGASI */}
         <div className="hidden md:flex items-center space-x-10 text-xs font-bold tracking-widest">
-          <Link to="/home" className={`${isActive('/home')} hover:text-emerald-600 transition`}>BERANDA</Link>
-          <Link to="/about" className={`${isActive('/about')} hover:text-emerald-600 transition`}>ABOUT</Link>
-          <Link to="/project" className={`${isActive('/project')} hover:text-emerald-600 transition`}>PROJECT</Link>
-          <Link to="/news" className={`${isActive('/news')} hover:text-emerald-600 transition`}>NEWS</Link>
+          <Link to="/" className={`${isActive('/home')} hover:text-emerald-600 transition`}>BERANDA</Link>
+          <Link to="/about" className={`${isActive('/about')} hover:text-emerald-600 transition`}>TENTANG KAMI</Link>
+          <Link to="/project" className={`${isActive('/project')} hover:text-emerald-600 transition`}>UNIT HUNIAN</Link>
+          <Link to="/news" className={`${isActive('/news')} hover:text-emerald-600 transition`}>BERITA</Link>
           <Link to="/contact" className="bg-emerald-900 text-white px-6 py-2 rounded-full hover:bg-amber-600 transition shadow-md">
             CONTACT
           </Link>

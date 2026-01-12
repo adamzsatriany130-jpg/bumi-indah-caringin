@@ -60,7 +60,7 @@ export default function Contact() {
             {/* Tombol Cepat WA */}
             <div className="mt-12">
               <a 
-                href="https://wa.me/6281234567890" 
+                href="https://wa.me/62895365064682" 
                 className="inline-flex items-center gap-3 bg-green-600 text-white px-8 py-4 rounded-full font-bold text-xs tracking-widest hover:bg-green-700 transition shadow-lg"
               >
                 <FaWhatsapp size={20} /> CHAT VIA WHATSAPP

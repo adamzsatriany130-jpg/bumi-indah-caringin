@@ -9,17 +9,17 @@ const features = [
   },
   {
     title: "Lokasi Strategis",
-    desc: "Hanya 10 menit dari akses Tol Bocimi dan Stasiun Caringin.",
+    desc: "Hanya 15 menit dari akses Tol Bocimi dan Stasiun Caringin.",
     icon: <HiOutlineMap className="text-4xl text-amber-600" />
   },
   {
     title: "Desain Modern",
-    desc: "Arsitektur tropis kontemporer yang memaksimalkan sirkulasi udara.",
+    desc: "Arsitektur Classic yang simple dan elegan.",
     icon: <HiOutlineHome className="text-4xl text-amber-600" />
   },
   {
-    title: "Udara Pegunungan",
-    desc: "Berada di kaki Gunung Salak dengan udara yang selalu segar.",
+    title: "Udara Sejuk",
+    desc: "Berada di salah satu kawasan dengan udara terbersih di Indonesia.",
     icon: <HiOutlineSparkles className="text-4xl text-amber-600" />
   }
 ];

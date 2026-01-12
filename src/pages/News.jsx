@@ -6,7 +6,7 @@ const newsItems = [
     title: "Progres Pembangunan Tahap 1 Mencapai 80%",
     date: "12 Januari 2026",
     category: "Update Progres",
-    excerpt: "Pembangunan infrastruktur jalan utama dan drainase di area klaster Jasmine hampir selesai tepat waktu.",
+    excerpt: "Pembangunan infrastruktur jalan utama dan drainase hampir selesai tepat waktu.",
     image: "https://placehold.co/800x500/1a2e26/white?text=Update+Pembangunan"
   },
   {
@@ -14,7 +14,7 @@ const newsItems = [
     title: "Promo Spesial Awal Tahun: Bebas Biaya KPR",
     date: "05 Januari 2026",
     category: "Promo",
-    excerpt: "Dapatkan penawaran khusus bebas biaya KPR dan subsidi bunga untuk 5 unit pertama di bulan ini.",
+    excerpt: "Dapatkan penawaran khusus untuk 5 unit pertama di bulan ini.",
     image: "https://placehold.co/800x500/c5a358/white?text=Promo+Januari"
   },
   {
@@ -22,7 +22,7 @@ const newsItems = [
     title: "Akses Tol Bocimi Seksi 2 Memperlancar Perjalanan",
     date: "28 Desember 2025",
     category: "Info Lokasi",
-    excerpt: "Kehadiran Tol Bocimi Seksi 2 membuat perjalanan dari Bumi Indah Caringin menuju Jakarta kini lebih singkat.",
+    excerpt: "Kehadiran Tol Bocimi Seksi 3 membuat perjalanan dari Bumi Indah Caringin menuju Jakarta kini lebih singkat.",
     image: "https://placehold.co/800x500/1a2e26/white?text=Akses+Tol"
   },
   {
@@ -30,7 +30,7 @@ const newsItems = [
     title: "Progres Pembangunan Tahap 1 Mencapai 80%",
     date: "12 Januari 2026",
     category: "Update Progres",
-    excerpt: "Pembangunan infrastruktur jalan utama dan drainase di area klaster Jasmine hampir selesai tepat waktu.",
+    excerpt: "Pembangunan infrastruktur jalan utama dan drainase hampir selesai tepat waktu.",
     image: "https://placehold.co/800x500/1a2e26/white?text=Update+Pembangunan"
   },
   {
@@ -38,7 +38,7 @@ const newsItems = [
     title: "Promo Spesial Awal Tahun: Bebas Biaya KPR",
     date: "05 Januari 2026",
     category: "Promo",
-    excerpt: "Dapatkan penawaran khusus bebas biaya KPR dan subsidi bunga untuk 5 unit pertama di bulan ini.",
+    excerpt: "Dapatkan penawaran khusus untuk 5 unit pertama di bulan ini",
     image: "https://placehold.co/800x500/c5a358/white?text=Promo+Januari"
   },
   {
@@ -46,7 +46,7 @@ const newsItems = [
     title: "Akses Tol Bocimi Seksi 2 Memperlancar Perjalanan",
     date: "28 Desember 2025",
     category: "Info Lokasi",
-    excerpt: "Kehadiran Tol Bocimi Seksi 2 membuat perjalanan dari Bumi Indah Caringin menuju Jakarta kini lebih singkat.",
+    excerpt: "Kehadiran Tol Bocimi Seksi 3 membuat perjalanan dari Bumi Indah Caringin menuju Jakarta kini lebih singkat.",
     image: "https://placehold.co/800x500/1a2e26/white?text=Akses+Tol"
   }
 ];

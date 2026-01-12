@@ -15,6 +15,7 @@ import About from './pages/About';
 import Project from './pages/Project';
 import News from './pages/News';
 import Contact from './pages/Contact';
+import ScrollToTop from './components/ScrollToTop';
 
 function App() {
   useEffect(() => {
@@ -23,13 +24,14 @@ function App() {
 
   return (
     <Router>
+      <ScrollToTop />
       <main className="bg-white antialiased relative overflow-x-hidden">
         {/* Navbar akan selalu ada di atas halaman manapun */}
         <Navbar />
         
         <Routes>
           {/* Ini adalah daftar jalur halaman kamu */}
-          <Route path="/home" element={<Home />} />
+          <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/project" element={<Project />} />
           <Route path="/news" element={<News />} />

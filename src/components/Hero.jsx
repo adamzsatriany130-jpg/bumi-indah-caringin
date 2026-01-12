@@ -10,6 +10,7 @@ import 'swiper/css/effect-fade';
 // Import Gambar Lokal (Gunakan file aslimu di folder assets)
 import img1 from '../assets/hero-caringin.jpg';
 import img2 from '../assets/tipe-miana.jpg';
+import img3 from '../assets/tipe-Takaful.jpg';
 
 export default function Hero() {
   const slides = [
@@ -22,7 +23,14 @@ export default function Hero() {
       img: img2,
       title: "Desain Modern",
       subtitle: "Arsitektur tropis kontemporer di Caringin Wetan."
+    },
+    {
+      img: img3,
+      title: "Kenyamanan",
+      subtitle: "Rumah yang dirancang untuk kenyamanan keluarga Anda."
     }
+
+
   ];
 
   return (
